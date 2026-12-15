@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AFRONEX AI</title>
+<style>
+body{background:#071326;color:white;font-family:Arial;text-align:center;padding:25px}
+h1{color:#35b8ff}
+input{padding:13px;width:85%;border-radius:10px}
+button{padding:13px;background:#168bd0;color:white;border:0;border-radius:10px;margin:10px}
+</style>
+</head>
+<body>
+<h1>AFRONEX AI</h1>
+<p>Votre intelligence, votre voix, votre assistant.</p>
+<input id="question" placeholder="Écris ton message">
+<button onclick="repondre()">Envoyer</button>
+<p id="reponse"></p>
+<script>
+function repondre(){
+let q=document.getElementById("question").value;
+document.getElementById("reponse").innerText=
+"Bienvenue sur AFRONEX AI ! Ton message est : "+q;
+}
+</script>
+</body>
+</html>
